@@ -1,0 +1,21 @@
+# Build artifacts
+dist/
+*.crx
+*.xpi
+*.zip
+
+# Signing keys
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
